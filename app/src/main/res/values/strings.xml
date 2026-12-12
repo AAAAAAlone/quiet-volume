@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name" formatted="false">"Quiet Volume Control"</string>
+    <string name="title" formatted="false">"Quiet Volume"</string>
+    <string name="help" formatted="false">"How to use"</string>
+    <string name="decrease" formatted="false">"Decrease by one percentage point"</string>
+    <string name="increase" formatted="false">"Increase by one percentage point"</string>
+    <string name="percent" formatted="false">"Volume scale, percent"</string>
+    <string name="guide" formatted="false">"Listening at night"</string>
+    <string name="instructions" formatted="false">"Set media volume to the first step, choose 10% and tap Start. Use the volume keys as usual. Fine-tune the percentage with the slider or the plus and minus buttons.\n\nAt 10%, each step has one tenth the original signal amplitude (−20 dB). Choose 100% for normal playback.\n\nGlobal mode can also quiet alarms and notifications. Use Player mode or stop the effect before sleep if you rely on an alarm. Some Bluetooth, casting and exclusive outputs bypass effects.\n\nTurn media volume down before stopping or switching modes. Sound can return to normal if the effect stops."</string>
+    <string name="ok" formatted="false">"Got it"</string>
+    <string name="choose" formatted="false">"Choose a mode"</string>
+    <string name="global_mode" formatted="false">"Global · mixed output"</string>
+    <string name="player_mode" formatted="false">"Player · compatible apps"</string>
+    <string name="cancel" formatted="false">"Cancel"</string>
+    <string name="failed" formatted="false">"Could not start. Reopen Quiet Volume."</string>
+    <string name="stop" formatted="false">"Stop"</string>
+    <string name="start" formatted="false">"Start"</string>
+    <string name="idle" formatted="false">"Off"</string>
+    <string name="media" formatted="false">"Media   "</string>
+    <string name="player" formatted="false">"Player  ▾"</string>
+    <string name="global" formatted="false">"Global  ▾"</string>
+    <string name="player_hint" formatted="false">"Reopen the player after starting. If it stays disconnected, try Global mode."</string>
+    <string name="global_hint" formatted="false">"Start at the first volume step. Global mode may also quiet alarms and notifications."</string>
+    <string name="scale" formatted="false">"Volume scale"</string>
+    <string name="lost" formatted="false">"Effect interrupted. Close other equalizers and retry."</string>
+    <string name="channel" formatted="false">"Volume control status"</string>
+    <string name="connecting" formatted="false">"Connecting"</string>
+    <string name="error_start" formatted="false">"Start failed. Reopen Quiet Volume."</string>
+    <string name="error_player" formatted="false">"Reopen your player or switch modes."</string>
+    <string name="error_global" formatted="false">"Global effect unavailable. Try Player mode."</string>
+    <string name="original" formatted="false">"Original volume"</string>
+    <string name="linked" formatted="false">"Player connected"</string>
+    <string name="connected" formatted="false">"Global effect connected"</string>
+    <string name="waiting" formatted="false">"Waiting for a player. Reopen your media app."</string>
+    <string name="notice" formatted="false">"Quiet Volume  ·  "</string>
+    <string name="privacy" formatted="false">"Privacy"</string>
+    <string name="privacy_text" formatted="false">"Quiet Volume is free, ad-free and offline. All processing runs on your device. The app does not record audio or collect or share personal data. Your scale, mode and notification prompt preference are stored locally. Clear app data or uninstall to remove them."</string>
+</resources>

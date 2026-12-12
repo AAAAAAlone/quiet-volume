@@ -2,7 +2,7 @@
 
 手机调到第一格还是太响？用 10%～100% 微调音量，保留原有音量键。免费，无广告，离线可用。
 
-**[下载 Android 安装包 v1.1](https://github.com/AAAAAAlone/quiet-volume/releases/download/v1.1/Quiet-Volume-v1.1.apk)**　·　[版本说明](https://github.com/AAAAAAlone/quiet-volume/releases/tag/v1.1)　·　Android 15 及以上
+**[下载 Android 安装包 v1.1](https://github.com/AAAAAAlone/quiet-volume/releases/download/v1.1/Quiet-Volume-v1.1.apk)**　·　[版本说明](https://github.com/AAAAAAlone/quiet-volume/releases/tag/v1.1)　·　Android 15 及以上　·　[源码与构建](#build)
 
 <p>
   <img src="images/cn.png" width="31%" alt="简体中文，媒体音量第一格，轻音设为 10%">
@@ -29,6 +29,22 @@
 
 音量处理在手机上完成。轻音无需登录，不联网、不录音，不收集或分享个人数据。音量比例、模式和通知提示偏好保存在本机。通知用于查看运行状态和停止音效，前台服务用于切换到其他应用后继续调节。
 
+<a id="build"></a>
+
+## 源码与构建
+
+[界面与音量处理](app/src/main/java/cn/quiet/volume) · [图标与多语言文案](app/src/main/res) · [音量测试](tests/GainTest.java) · [构建脚本](build.sh)
+
+轻音用 Android 的 `DynamicsProcessing` 调节输入增益。想看 10% 为什么对应 −20 dB，可以从 [Gain.java](app/src/main/java/cn/quiet/volume/Gain.java) 读起。
+
+在 macOS 或 Linux 上准备 JDK 17、Android SDK Platform 36、Build Tools 36.1.0、Bash、zip 和 OpenSSL。将 `JAVA_HOME` 指向 JDK 17，`ANDROID_HOME` 指向 SDK，在仓库根目录运行
+
+```bash
+./build.sh
+```
+
+脚本先测试 10% 到 100% 的 91 档音量及上下限，再生成并验证本地测试包 `build/Quiet-Volume-test.apk`。每次运行都使用新的临时签名，建议在干净的 Android 15 或更高版本模拟器上测试。日常使用或覆盖升级请下载上方正式版。
+
 ## 音量調整助手·輕音
 
 手機音量調到第一格還是太大？選 10%，點「開啟輕音」，再用音量鍵微調。免費、無廣告，支援離線使用。全域模式也可能降低鬧鐘音量，睡前可關閉輕音或使用播放器模式。
@@ -39,4 +55,4 @@ Still too loud at the lowest volume setting? Start at the first media step, sele
 
 Global mode can also quiet alarms and notifications. Use Player mode with compatible apps or stop the effect before sleep. Turn down media volume before changing routes or stopping the effect. Some Bluetooth and casting outputs bypass audio effects.
 
-[Download the signed APK](https://github.com/AAAAAAlone/quiet-volume/releases/download/v1.1/Quiet-Volume-v1.1.apk)
+[Download the signed APK](https://github.com/AAAAAAlone/quiet-volume/releases/download/v1.1/Quiet-Volume-v1.1.apk) · [Source and local build](#build)

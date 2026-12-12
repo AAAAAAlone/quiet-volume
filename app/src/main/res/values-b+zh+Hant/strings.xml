@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name" formatted="false">"音量調整助手·輕音"</string>
+    <string name="title" formatted="false">"輕音"</string>
+    <string name="help" formatted="false">"使用說明"</string>
+    <string name="decrease" formatted="false">"調低一個百分點"</string>
+    <string name="increase" formatted="false">"調高一個百分點"</string>
+    <string name="percent" formatted="false">"音量比例，百分比"</string>
+    <string name="guide" formatted="false">"夜間怎麼調"</string>
+    <string name="instructions" formatted="false">"先把媒體音量調到第一格，選 10% 並開啟輕音，再用音量鍵調整。滑桿和加減鍵可以微調比例。\n\n10% 會把每一格的訊號振幅降至原來的十分之一（−20 dB）。100% 恢復原音量。\n\n全域模式可能同時降低通知和鬧鐘音量。需要鬧鐘時，請用播放器模式或睡前關閉。部分藍牙裝置和投放路徑可能略過音效。\n\n關閉輕音、切換模式或音效中斷時，聲音會恢復。請先調低系統音量。"</string>
+    <string name="ok" formatted="false">"知道了"</string>
+    <string name="choose" formatted="false">"選擇調整方式"</string>
+    <string name="global_mode" formatted="false">"全域模式 · 整體調低"</string>
+    <string name="player_mode" formatted="false">"播放器模式 · 僅限相容應用程式"</string>
+    <string name="cancel" formatted="false">"取消"</string>
+    <string name="failed" formatted="false">"無法啟動，請重新開啟輕音"</string>
+    <string name="stop" formatted="false">"關閉輕音"</string>
+    <string name="start" formatted="false">"開啟輕音"</string>
+    <string name="idle" formatted="false">"待開啟"</string>
+    <string name="media" formatted="false">"媒體音量   "</string>
+    <string name="player" formatted="false">"播放器  ▾"</string>
+    <string name="global" formatted="false">"全域  ▾"</string>
+    <string name="player_hint" formatted="false">"開啟後重新開啟播放器。若一直顯示等待，請試試全域模式。"</string>
+    <string name="global_hint" formatted="false">"先調到第一格，再開啟輕音。全域模式下，鬧鐘和通知音量也可能降低。"</string>
+    <string name="scale" formatted="false">"音量比例"</string>
+    <string name="lost" formatted="false">"音效已中斷，請關閉其他等化器後重試"</string>
+    <string name="channel" formatted="false">"輕音執行狀態"</string>
+    <string name="connecting" formatted="false">"正在連接音效"</string>
+    <string name="error_start" formatted="false">"啟動失敗，請重新開啟輕音"</string>
+    <string name="error_player" formatted="false">"連接失敗，請重開播放器或切換模式"</string>
+    <string name="error_global" formatted="false">"全域音效無法使用，請切換為播放器模式"</string>
+    <string name="original" formatted="false">"原音量"</string>
+    <string name="linked" formatted="false">"已連接播放器"</string>
+    <string name="connected" formatted="false">"已連接全域音效"</string>
+    <string name="waiting" formatted="false">"等待播放器，請重新開啟播放應用程式"</string>
+    <string name="notice" formatted="false">"輕音  ·  "</string>
+    <string name="privacy" formatted="false">"隱私權說明"</string>
+    <string name="privacy_text" formatted="false">"輕音免費，無廣告，離線可用。音量處理都在手機上完成。輕音不錄音，不收集或分享個人資料。比例、模式和通知提示偏好儲存在本機，清除應用程式資料或解除安裝即可移除。"</string>
+</resources>
